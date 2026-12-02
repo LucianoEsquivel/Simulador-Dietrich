@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dietrich-unificado-V01.12.2026.15.07'; // Nueva versión unificada
+const CACHE_NAME = 'dietrich-unificado-V02.12.2026.10.53'; // Nueva versión unificada
 
 const assets = [
   // --- ARCHIVOS SIMULADOR (RAÍZ) ---

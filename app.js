@@ -660,7 +660,7 @@ const bancos = {
                         nombre: "Ranger V6", 
                         destacado: true,
                         gastos: 17, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Esta tasa aplica para: Ranger XLS V6, XLT V6 y LTD+ V6, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Esta tasa aplica para: Ranger XLS V6, XLT V6 y LTD+ V6, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger V6",
                         plazos: [{ m: 18, c: 55.56, tna: "0%", cft: "0%", ltv: 40000000, info: "TNA 0%" }] 
                     },
@@ -669,11 +669,11 @@ const bancos = {
                         nombre: "Everest", 
                         destacado: true,
                         ltv: 30000000, gastos: 17, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Esta tasa aplica solo para: Everest Titanium, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Esta tasa aplica solo para: Everest Titanium, la cuota incluye capital, intereses e IVA",
                         utilPara: "Everest",
                         plazos: 
                         [
-                            { m: 18, tna: "0%",     cft: "0%",     c: 55.56, }, 
+                            { m: 18, tna: "0,00%",  cft: "0,00%",  c: 55.56, }, 
                             { m: 24, tna: "14,90%", cft: "19,60%", c: 49.86, }
                         ] 
                     },
@@ -682,20 +682,20 @@ const bancos = {
                         nombre: "Territory Titanium", 
                         destacado: true,
                         ltv: 25000000, gastos: 17, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Línea exclusiva para Territory Titanium, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Línea exclusiva para Territory Titanium, la cuota incluye capital, intereses e IVA",
                         utilPara: "Solo Territory Titanium",
-                        plazos: [{ m: 24, c: 41.67, tna: "0%", cft: "0%", ltv: 25000000, info: "TNA 0%" }] 
+                        plazos: [{ m: 24, c: 41.67, tna: "0,00%", cft: "0,00%", ltv: 25000000}] 
                     }, 
 
                     { 
                         nombre: "Territory", 
                         destacado: true,
                         gastos: 17, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Aplica para: Territory SEL, Territory Titanium, Territory HEV, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Aplica para: Territory SEL, Territory Titanium, Territory HEV, la cuota incluye capital, intereses e IVA",
                         utilPara: "Todas las Territory",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 15000000, info: "TNA 0%" }, 
-                            { m: 18, c: 55.56, tna: "0%", cft: "0%", ltv: 25000000, info: "TNA 0%" }
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 15000000, }, 
+                            { m: 18, c: 55.56, tna: "0,00%", cft: "0,00%", ltv: 25000000, },
                         ] 
                     },
 
@@ -703,30 +703,30 @@ const bancos = {
                         nombre: "Tasa especial Ranger XL", 
                         destacado: true,
                         gastos: 2, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Aplica para: Ranger XL, 4x2, 4x4 y Chasis (Todas las XL), la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Aplica para: Ranger XL, 4x2, 4x4 y Chasis (Todas las XL), la cuota incluye capital, intereses e IVA",
                         utilPara: "Todas las Ranger XL",
-                        plazos: [{ m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 18000000, info: "TNA 0%" }] 
+                        plazos: [{ m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 18000000,}] 
                     },
 
                     { 
                         nombre: "Especial Ranger XL ¡NOVEDAD!", 
                         destacado: true,
                         gastos: 2, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 25/11/2026, aplica para Ranger XL 4x4 MT y Ranger XL CS 4x2, seguro cautivo, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Ranger XL 4x4 MT y Ranger XL CS 4x2, seguro cautivo, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger XL 4x4 MT y Ranger XL CS 4x2",
-                        plazos: [{ m: 18, c: 55.56, tna: "0%", cft: "0%", ltv: 20000000, }] 
+                        plazos: [{ m: 18, c: 55.56, tna: "0,00%", cft: "0,00%", ltv: 20000000, }] 
                     },
                      
                     { 
                         nombre: "Especial UVA Ranger", 
                         destacado: true,
                         ltv: 60, gastos: 8.05, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger excepto Raptor, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger excepto Raptor, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
-                            { m: 24, c: 41.67, tna: "0%", cft: "0%", ltv: 60, info: "TNA 0%" }, 
-                            { m: 36, c: 27.78, tna: "0%", cft: "0%", ltv: 60, info: "TNA 0%" }
+                            { m: 24, c: 41.67, tna: "0,00%", cft: "0,00%", ltv: 60,  }, 
+                            { m: 36, c: 27.78, tna: "0,00%", cft: "0,00%", ltv: 60,  }
                         ] 
                     },
 
@@ -734,12 +734,12 @@ const bancos = {
                         nombre: "Tasa Especial Ranger (LTV 80% / tasa 0%)", 
                         destacado: false,
                         ltv: 60, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger, excepto Raptor, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger, excepto Raptor, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", g: 2, ltv: 25, }, 
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", g: 17, ltv: 80, }, 
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", g: 2, ltv: 25, }, 
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", g: 17, ltv: 80, }, 
                             { m: 24, c: 52.77, tna: "19,90%", cft: "26,92%", g: 2, ltv: 25,}, 
                             { m: 24, c: 52.77, tna: "19,90%", cft: "26,92%", g: 17, ltv: 80}, 
                             { m: 36, c: 45.47, tna: "29,90%", cft: "42,82%", g: 17, ltv: 60, }
@@ -750,12 +750,12 @@ const bancos = {
                         nombre: "Tasa Especial Ranger (TNA 0% / 26,9%)", 
                         destacado: false,
                         ltv: 25000000, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger, excepto Raptor, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger, excepto Raptor, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
                             { m: 12, c: 94.53, tna: "19,90%", cft: "26,92%", g: 2, ltv: 25000000,}, 
-                            { m: 18, c: 55.56, tna: "0%", cft: "0%", ltv: 30000000, g: 17,}
+                            { m: 18, c: 55.56, tna: "0,00%", cft: "0,00%", ltv: 30000000, g: 17,}
                         ] 
                     },
 
@@ -763,7 +763,7 @@ const bancos = {
                         nombre: "Plan Cosecha (Cuotas Semestrales)", 
                         destacado: false,
                         seguro: "Liberado", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger excepto Raptor, Seguro liberado, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger excepto Raptor, Seguro liberado, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
@@ -776,12 +776,12 @@ const bancos = {
                         nombre: "Especial UVA Transit 24/36", 
                         destacado: false,
                         gastos: 8.05, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Transit, excepto las E-Transit, para personas fisicas, seguro liberado, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Transit, excepto las E-Transit, para personas fisicas, seguro liberado, la cuota incluye capital, intereses e IVA",
                         utilPara: "Transit excepto E-Transit",
                         plazos: 
                         [
-                            { m: 24, c: 41.67, tna: "0%", cft: "0%", ltv: 60,}, 
-                            { m: 36, c: 27.78, tna: "0%", cft: "0%", ltv: 60,}
+                            { m: 24, c: 41.67, tna: "0,00%", cft: "0,00%", ltv: 60,}, 
+                            { m: 36, c: 27.78, tna: "0,00%", cft: "0,00%", ltv: 60,}
                         ] 
                     },
                     
@@ -789,34 +789,14 @@ const bancos = {
                         nombre: "Transit Especial", 
                         destacado: false,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Seguro liberado para Transit. aplica para todos los modelos de Transit, excepto E-Transit. la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Seguro liberado para Transit. aplica para todos los modelos de Transit, excepto E-Transit. la cuota incluye capital, intereses e IVA",
                         utilPara: "Transit excepto E-Transit",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 60,}, 
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 60,}, 
                             { m: 24, c: 52.77, tna: "19,90%", cft: "26,92%", ltv: 75,}, 
-                            { m: 36, c: 45.53, tna: "30%", cft: "42,99%", ltv: 75,}
+                            { m: 36, c: 45.53, tna: "30,00%", cft: "42,99%", ltv: 75,}
                         ] 
                     },
-
-
-/*
-                  { 
-                        nombre: "UVA Promocional", 
-                        destacado: true,
-                        tna: "14%",cft: "16,94%", gastos: 2, ltv: 60, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Todos los vehiculos",
-                        utilPara: "Todos los vehiculos",
-                        plazos: [
-                            { m: 12, c: 91.14,}, 
-                            { m: 18, c: 63.25,}, 
-                            { m: 24, c: 49.35,},
-                            { m: 36, c: 35.52,},
-                            { m: 48, c: 28.69,},
-                            { m: 60, c: 24.65,},
-                        ] 
-                    },
-
-*/
                     
                 ]
             },
@@ -830,10 +810,10 @@ const bancos = {
                         nombre: "Territory", 
                         destacado: true,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Aplica para: Territory SEL, Territory Titanium, Territory HEV y Platinum, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Aplica para: Territory SEL, Territory Titanium, Territory HEV y Platinum, la cuota incluye capital, intereses e IVA",
                         utilPara: "Todas las Territory",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%",     cft: "0%",     ltv: 15000000,}, 
+                            { m: 12, c: 83.33, tna: "0,00%",  cft: "0,00%", ltv: 15000000,}, 
                             { m: 18, c: 65.68, tna: "19,90%", cft: "24,35%", ltv: 20000000, }
                         ] 
                     },
@@ -842,9 +822,9 @@ const bancos = {
                         nombre: "Especial Ranger XL", 
                         destacado: true,
                         gastos: 2, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Ranger XL 4x2, 4x4 y Chasis, seguro cautivo, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Ranger XL 4x2, 4x4 y Chasis, seguro cautivo, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger XL",
-                        plazos: [{ m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 18000000, }] 
+                        plazos: [{ m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 18000000, }] 
                     },
 
                     { 
@@ -853,26 +833,26 @@ const bancos = {
                         gastos: 2, seguro: "Cautivo", baseCalculo: 1000, 
                         descripcion: "Fecha de vigencia: 25/11/2026, aplica para Ranger XL 4x4 MT y Ranger XL CS 4x2, seguro cautivo, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger XL 4x4 MT y Ranger XL CS 4x2",
-                        plazos: [{ m: 18, c: 55.56, tna: "0%", cft: "0%", ltv: 20000000, }] 
+                        plazos: [{ m: 18, c: 55.56, tna: "0,00%", cft: "0,00%", ltv: 20000000, }] 
                     },
 
                     { 
                         nombre: "Especial Ranger Semestral", 
                         destacado: true,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Ranger XL y XLS, seguro liberado, sin gastos de otorgamiento, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Ranger XL y XLS, seguro liberado, sin gastos de otorgamiento, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger XL y XLS",
                         plazos: 
                         [
                             { m: 12, c: 686.52, tna: "39,90%", cft: "54,11%", ltv: 50, }, 
-                            { m: 24, c: 459.41, tna: "49,90%", cft: "69,49%", ltv: 50, }
+                            { m: 24, c: 445.79, tna: "46,90%", cft: "64,80%", ltv: 50, }
                         ] 
                     },
                     { 
                         nombre: "Comercial Ranger XL/XLS (cautivo)",
                         destacado: false, 
                         gastos: 2, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Financiación para Ranger XL/XLS con seguro cautivo, seguro de vida 0,20% sobre saldo.",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Financiación para Ranger XL/XLS con seguro cautivo, seguro de vida 0,20% sobre saldo.",
                         utilPara: "Ranger XL y XLS",
                         plazos: 
                         [
@@ -886,7 +866,7 @@ const bancos = {
                         nombre: "Comercial Ranger XL/XLS (liberado)", 
                         destacado: true,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Financiación comercial para Ranger XL y XLS con seguro liberado, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Financiación comercial para Ranger XL y XLS con seguro liberado, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger XL y XLS",
                         plazos: 
                         [
@@ -900,7 +880,7 @@ const bancos = {
                         nombre: "Especial E-Transit (NOVEDAD)", 
                         destacado: false,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 25/11/2026, aplica para E-Transit, seguro de vida 0,20% sobre saldo, seguro liberado.",
+                        descripcion: "Fecha de vigencia: 25/12/2026, aplica para E-Transit, seguro de vida 0,20% sobre saldo, seguro liberado.",
                         utilPara: "E-Transit",
                         plazos: 
                         [ 
@@ -913,11 +893,11 @@ const bancos = {
                         nombre: "Especial Transit (cautivo)", 
                         destacado: false,
                         gastos: 2, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Transit excepto las E-Transit, seguro de vida 0,20% sobre saldo, seguro cautivo.",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Transit excepto las E-Transit, seguro de vida 0,20% sobre saldo, seguro cautivo.",
                         utilPara: "Transit excepto E-Transit",
                         plazos: 
                         [
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 60, }, 
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 60, }, 
                             { m: 24, c: 50.74, tna: "17,90%", cft: "21,67%", ltv: 75, }, 
                             { m: 36, c: 43.99, tna: "30,00%", cft: "38,68%", ltv: 75, }
                         ]
@@ -927,11 +907,11 @@ const bancos = {
                         nombre: "Especial Transit (liberado)", 
                         destacado: false,
                         gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Transit excepto las E-Transit, seguro liberado, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Transit excepto las E-Transit, seguro liberado, seguro de vida 0,20% sobre saldo",
                         utilPara: "Transit excepto E-Transit",
                         plazos: 
                         [
-                            { m: 12, c: 83.33, tna: "0%", cft: "0%", ltv: 60, }, 
+                            { m: 12, c: 83.33, tna: "0,00%", cft: "0,00%", ltv: 60, }, 
                             { m: 24, c: 51.81, tna: "19,90%", cft: "24,35%", ltv: 75, }, 
                             { m: 36, c: 45.21, tna: "32,00%", cft: "41,69%", ltv: 75, }
                         ]
@@ -941,7 +921,7 @@ const bancos = {
                         nombre: "Generales Canal Comercial (cautivo)", 
                         destacado: true,
                         tna: "43,90%", ltv: 75, gastos: 2, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit, seguro de vida 0,20% sobre saldo",
                         utilPara: "Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         plazos: 
                         [
@@ -956,7 +936,7 @@ const bancos = {
                         nombre: "Generales Canal Comercial (liberado)", 
                         destacado: true,
                         tna: "46,90%", ltv: 75, gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         utilPara: "Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         plazos: 
                         [
@@ -971,7 +951,7 @@ const bancos = {
                         nombre: "Generales Canal MiPyme (cautivo)", 
                         destacado: true,
                         tna: "34,00%", ltv: 75, gastos: 2, seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit, seguro de vida 0,20% sobre saldo",
                         utilPara: "Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         plazos: 
                         [
@@ -986,7 +966,7 @@ const bancos = {
                         nombre: "Generales Canal MiPyme (liberado)", 
                         destacado: true,
                         tna: "37,00%", ltv: 75, gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         utilPara: "Kuga, Maverick, F-150, Mustang, Ranger, Territory, Bronco, Transit",
                         plazos: 
                         [
@@ -1001,7 +981,7 @@ const bancos = {
                         nombre: "Mi Pyme - Ranger", 
                         destacado: false,
                         gastos: 2, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Línea Mi Pyme exclusiva para unidades Ford Ranger, excepto Raptor",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Línea Mi Pyme exclusiva para unidades Ford Ranger, excepto Raptor",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
@@ -1014,7 +994,7 @@ const bancos = {
                         nombre: "Mi Pyme - Transit", 
                         destacado: false,
                         gastos: 2, seguro: "Cautivo", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, Línea Mi Pyme para unidades Ford Transit, excepto E-Transit.",
+                        descripcion: "Fecha de vigencia: 02/12/2026, Línea Mi Pyme para unidades Ford Transit, excepto E-Transit.",
                         utilPara: "Transit excepto E-Transit",
                         plazos: 
                         [
@@ -1027,7 +1007,7 @@ const bancos = {
                         nombre: "Especial UVA Transit", 
                         destacado: false,
                         tna: "10,00%", cft: "12,79%", ltv: 60, gastos: 2, seguro: "LIBERADO", esUVA: true, valorUVA: 1706.43, baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para Transit, excepto E-Transit, para personas fisicas y juridicas, seguro liberado, la cuota incluye capital e intereses",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para Transit, excepto E-Transit, para personas fisicas y juridicas, seguro liberado, la cuota incluye capital e intereses",
                         utilPara: "Transit excepto E-Transit",
                         plazos: 
                         [
@@ -1040,7 +1020,7 @@ const bancos = {
                         nombre: "General UVA Ranger", 
                         destacado: false,
                         tna: "19,00%", cft: "25,57%", ltv: 60, gastos: 2, seguro: "LIBERADO", esUVA: true, valorUVA: 1706.43, baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todos los modelos de Ranger, la cuota incluye capital, intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todos los modelos de Ranger, la cuota incluye capital, intereses e IVA",
                         utilPara: "Ranger",
                         plazos: 
                         [
@@ -1056,7 +1036,7 @@ const bancos = {
                         nombre: "Ranger USD 12/24", 
                         destacado: false,
                         moneda: "USD", ltv: 50, gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger excepto Raptor, seguro de vida 0,20% sobre saldo.",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger excepto Raptor, seguro de vida 0,20% sobre saldo.",
                         utilPara: "Ranger excepto Raptor",
                         plazos: 
                         [
@@ -1069,7 +1049,7 @@ const bancos = {
                         nombre: "Ranger USD", 
                         destacado: false,
                         moneda: "USD", tna: "11,00%", cft: "14,56%", ltv: 50, gastos: 2, seguro: "LIBERADO", baseCalculo: 1000, 
-                        descripcion: "Fecha de vigencia: 02/11/2026, aplica para todas las versiones de Ranger, excepto Raptor, seguro de vida 0,20% sobre saldo",
+                        descripcion: "Fecha de vigencia: 02/12/2026, aplica para todas las versiones de Ranger, excepto Raptor, seguro de vida 0,20% sobre saldo",
                         utilPara: "Ranger",
                         plazos: 
                         [
@@ -1359,37 +1339,37 @@ const bancos = {
                 planes: [
 
                     { 
-                        nombre: "Amarok 0km Combo", 
+                        nombre: "Amarok (excepto Trendline)", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Vigencia: 05/11/2026 - 30/11/2026, Aplica para: Amarok todas las versiones, disponible para persona fisica,",
-                        utilPara: "Amarok",
-                        plazos: [
-                            { m: 12, c: 83.33, tna: "0%", ltv: 16500000, g: 2 },
-                        ] 
-                    },
-
-                    { 
-                        nombre: "Autos 0km Combo", 
-                        destacado: true,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Vigencia: 05/11/2026 - 30/11/2026, Aplica para: Todos los modelos excepto Amarok, disponible para persona fisica,",
-                        utilPara: "Todos los modelos excepto Amarok",
-                        plazos: [
-                            { m: 18, c: 55.56, tna: "0%", ltv: 13500000, g: 16.82 },
-                        ] 
-                    },
-
-                    { 
-                        nombre: "Amarok financia mas", 
-                        destacado: true,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para todas las Amarok excepto Trendline, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica y juridica, para venta directa tanto para persona fisica como juridica, sin restriccion de unidades para las versiones Amarok CL 4x2 manual, Cl 4x2 AT y Highline 4x2 AT, las demas versiones de Amarok solo se pueden utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        descripcion: "los montos expresados en esta tasa sin documentacion, presentando documentacion se puede llegar a un capital maximo de $36.500.000, Aplica para todas las Amarok excepto Trendline, vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
                         utilPara: "Amarok (excepto Trendline)",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%",  g: 16, ltv: 36500000 },
-                            { m: 18, c: 55.56, tna: "0%",  g: 16.5,   ltv: 24500000 },
-                            { m: 24, c: 41.67, tna: "0%",  g: 15.3,   ltv: 16500000 },
+                            { m: 12, c: 83.33, tna: "0,0%", ltv: 32500000, g: 16 },
+                        ] 
+                    },
+
+                    { 
+                        nombre: "Amarok 18 y 24 meses (Excepto Trendline 4x4)", 
+                        destacado: true,
+                        seguro: "CAUTIVO", baseCalculo: 1000, 
+                        descripcion: "Aplica para todas las Amarok excepto Trendline 4x4, vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        utilPara: "Amarok (excepto Trendline 4x4)",
+                        plazos: [
+                            { m: 18, c: 55.56, tna: "0,00%", ltv: 24500000, g: 16.6 },
+                            { m: 24, c: 41.67, tna: "0,00%", ltv: 16500000, g: 15.31 },
+                        ] 
+                    },
+
+                    { 
+                        nombre: "Amarok Trendline", 
+                        destacado: true,
+                        seguro: "CAUTIVO", baseCalculo: 1000, 
+                        descripcion: "Aplica para Amarok (Solo versiones Trendline), vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica, para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        utilPara: "Amarok Trendline",
+                        plazos: [
+                            { m: 12, c: 83.33, tna: "0,0%",     ltv: 26500000, g: 14.1 },
+                            { m: 24, c: 48.15, tna: "11,90%",   ltv: 20000000, g: 15.31 },
                         ] 
                     },
 
@@ -1397,18 +1377,19 @@ const bancos = {
                         nombre: "Amarok sin quebranto", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para todas las Amarok excepto Trendline, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        descripcion: "Aplica para todas las Amarok excepto Trendline, vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
                         utilPara: "Amarok (excepto Trendline)",
                         plazos: [
                             { m: 12, c: 83.33, tna: "0,0%",    ltv: 18500000, g: 2 },
                             { m: 12, c: 94.53, tna: "19,9%",   ltv: 28000000, g: 2 },
                         ] 
                     },
+
                     { 
                         nombre: "Amarok largo plazo 40 millones", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Amarok Highline AT, Amarok V6 (Todas las versiones), vigencia 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica, como de juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        descripcion: "Aplica para Amarok Highline AT, Amarok V6 (Todas las versiones), vigencia 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto de persona fisica, como de juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
                         utilPara: "Amarok Highline AT y Amarok V6",
                         plazos: [
                             { m: 36, c: 43.50, tna: "26,9%",   g: 14.1, ltv: 40000000 },
@@ -1416,104 +1397,88 @@ const bancos = {
                             { m: 60, c: 37.53, tna: "32,5%",   g: 14.1, ltv: 40000000 },
                         ] 
                     },
-                    { 
-                        nombre: "Amarok Trendline", 
-                        destacado: true,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Amarok (Solo versiones Trendline), vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica, para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
-                        utilPara: "Amarok Trendline",
-                        plazos: [
-                            { m: 12, c: 83.33, tna: "0,0%",     ltv: 26500000, g: 14.1 },
-                            { m: 24, c: 48.15, tna: "11,90%",   ltv: 20000000, g: 15.31 },
-                        ] 
-                    },
+
                     { 
                         nombre: "Especial Autos", 
                         destacado: false,
                         tna: "varios",  seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para todos los modelos excepto Amarok, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
+                        descripcion: "Aplica para todos los modelos excepto Amarok, vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
                         utilPara: "Todos los modelos excepto Amarok",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%",      g: 14.705, ltv: 23000000 },
-                            { m: 18, c: 55.56, tna: "0%",      g: 16.9,  ltv: 15500000 },
-                            { m: 24, c: 47.93, tna: "11,50%",  g: 15.52,  ltv: 17000000 }
+                            { m: 12, c: 83.33, tna: "0,00%",  g: 14.71, ltv: 23000000 },
+                            { m: 18, c: 55.56, tna: "0,00%",  g: 16.9,  ltv: 15500000 },
+                            { m: 24, c: 47.93, tna: "11,50%", g: 16.52, ltv: 17000000 }
                         ] 
                     },
-                    { 
-                        nombre: "Autos sin quebranto", 
-                        destacado: true,
-                        tna: "0%", seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para los modelos Virtus Sense, Polo Comfortline y Highline, Tera Comfort, Highline y Outfit, Nivus (Todas las versiones), T-Cross Comfortline, Highline y Extreme, Taos Highline y Bitono, Tiguan Life, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canala de venta por concesionario, para venta directa tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
-                        utilPara: "Tera, T-Cross, Polo, Nivus, Taos, Tiguan, Virtus",
-                        plazos: [
-                            { m: 12, c: 83.33, tna: "0,00%",   g: 2,   ltv: 15000000 },
-                            { m: 12, c: 94.53, tna: "19,90%",   g: 2,   ltv: 26000000 },
-                        ] 
-                    },
+
                     { 
                         nombre: "Autos financia mas", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Virtus Sense, Polo Comfortline y Highline, Tera Comfort, Highline y Outfit, Nivus (Todas las versiones), T-Cross COmfortline, Highline y Extreme y Tiguan Life, Taos Highline y Bitono vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña",
-                        utilPara: "Tera, T-Cross, Polo, Nivus, Taos,Tiguan, Virtus",
+                        descripcion: "Vigencia: 02/12/2026 - 31/12/2026, Modelos 12, 18 y 24 meses: Virtus Sense, Polo Comfortline y Highline, Tera Comfort, Highline y Outfit, Nivus todas las versiones, T-Cross Trendline AT, Comfortline, Highline y Extreme, Tiguan Life, Taos Comfortline y Highline y Highline BiTono, Modelos 36 meses: Los modelos indicados anteriormente + Tera todas las versiones, disponible para persona fisica y juridica, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña, seguro cautivo de VW Broker",
+                        utilPara: "Virtus, Polo, Tera, Nivus, T-Cross, Tiguan, Taos",
                         plazos: [
                             { m: 12, c: 83.33, tna: "0%",    g: 12.9, ltv: 28000000 },
-                            { m: 18, c: 55.56, tna: "0%",    g: 15.31, ltv: 20000000 },
-                            { m: 24, c: 41.67, tna: "0%",    g: 17.2, ltv: 17000000 }
+                            { m: 18, c: 55.56, tna: "0%",    g: 15.2, ltv: 23000000 },
+                            { m: 24, c: 41.67, tna: "0%",    g: 17.2, ltv: 17500000 },
+                            { m: 36, c: 27.78, tna: "0%",    g: 16.6, ltv: 12000000 },
                         ] 
                     },
+
                     { 
-                        nombre: "Tasa 0% Tera, Nivus y T-Cross", 
+                        nombre: "Autos sin quebranto 12M (0% - $15MM / 19,9% - $26MM)", 
                         destacado: true,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Modelos: (12, 18 y 24 meses) Tera Confort, Nivus Comfortlien, Nivus Trendline, T-Cross Trendline, Modelos (36 meses) Tera (Todas las versioens), Nivus Comfortline, Nivus Trendlune, T-Cross Trendline, Vigencia 02/11/2026 - 30/11/2026, disponible para persona juridica y fisica, para venta directa, tanto de persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciedno uso de la misma campaña",
-                        utilPara: "Tera Comfort, Nivus Comfortline, Trenline y T-Cross Trendline",
+                        tna: "0%", seguro: "CAUTIVO", baseCalculo: 1000, 
+                        descripcion: "Vigencia 02/12/2026 - 31/12/2026, Modelos: Virtus Sense, Polo Comfortline y Highline, Tera Comfort Higline y Outfit, Nivus todas las versiones, T-Cross Trendline AT, Comfortline, Highline y Extreme, Tiguan Linfe, Taos Comfortline, Highline y Highline Bitono, disponible para persona fisica y juridica, para venta tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña, seguro cautivo: VW Broker",
+                        utilPara: "Virtus, Polo, Tera, Nivus, T-Cross, Tiguan, Taos",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%", ltv: 23000000, g: 8.5 },
-                            { m: 18, c: 55.56, tna: "0%", ltv: 23000000, g: 16 },
-                            { m: 24, c: 41.67, tna: "0%", ltv: 17500000, g: 17.1 },
-                            { m: 36, c: 27.78, tna: "0%", ltv: 12000000, g: 16.5 },
+                            { m: 12, c: 83.33, tna: "0,00%",   g: 2, ltv: 15000000 },
+                            { m: 12, c: 94.53, tna: "19,90%",  g: 2, ltv: 26000000 },
                         ] 
                     },
+
                     { 
-                        nombre: "Tera, Nivus y T-Cross", 
+                        nombre: "Autos sin quebranto 12M - 0% - $18MM", 
                         destacado: true,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Vigencia: 02/11/2026 - 30/11/2026, Aplica para: Tera Comfort, Nivus Comfortline, Nivus Trendline, T-Cross Trendline, disponible para persona fisica y juridica, para venta directa, tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña, seguro cautivo (VW Broker)",
-                        utilPara: "Tera, Nivus y T-Cross",
+                        tna: "0%", seguro: "CAUTIVO", baseCalculo: 1000, 
+                        descripcion: "Vigencia 02/12/2026 - 31/12/2026, Modelos: Polo Comfortline y Highline, Tera Comfort, Highline y Outfit, Nivus COmfortline y Highline y Outfit, T-Cross Comdortline y Highline y Extreme, disponible para persona fisica y juridica, para venta directa tanto persona fisica como juridica solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña, seguro cautivo: VW Broker",
+                        utilPara: "Polo, Tera, Nivus, T-Cross",
                         plazos: [
-                            { m: 12, c: 83.33, tna: "0%", ltv: 18000000, g: 2 },
+                            { m: 12, c: 83.33, tna: "0,00%", g: 2, ltv: 18000000 },
                         ] 
                     },
+
                     { 
-                        nombre: "Autos largo plazo 20 millones", 
+                        nombre: "Autos largo plazo $20M", 
                         destacado: false,
-                        seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Polo Comfortline, Highline, Tera Comfortline, Highline y Outfit, Nivus (Todas las versiones) y Virtus Sense, vigencia desde el 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
+                        tna: "varios",  seguro: "CAUTIVO", baseCalculo: 1000, 
+                        descripcion: "Vigencia 02/12/2026 - 31/12/2026, Modelos: Polo Comfortline y Highline, Tera COmfortline, Highline y Outfit, Nivus todas las versiones y Virtus Sense, disponible para persona fisica y juridica, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma campaña, seguro cautivo de VW Broker",
                         utilPara: "Polo, Tera, Nivus y Virtus",
                         plazos: [
                             { m: 36, c: 37.91, tna: "18,00%",    g: 14.1, ltv: 20000000 },
                             { m: 48, c: 34.41, tna: "23,00%",    g: 14.1, ltv: 20000000 },
                             { m: 60, c: 32.73, tna: "26,00%",    g: 14.1, ltv: 20000000 },
                         ] 
-                    },  
+                    },
+
                     { 
-                        nombre: "Autos largo plazo 18.5 millones Polo Track/Robust", 
+                        nombre: "Autos largo plazo Polo Track/Robust", 
                         destacado: false,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Polo Track y Robust, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica, para el canal de venta por cocnesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
+                        descripcion: "Aplica para Polo Track y Robust, vigencia: 02/12/2026 - 31/12/2026, disponible para persona fisica, juridica, para el canal de venta por cocnesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
                         utilPara: "Polo Track y Robust",
                         plazos: [
                             { m: 36, c: 37.91, tna: "18,00%",    g: 14.1, ltv: 18500000 },
                             { m: 48, c: 34.41, tna: "23,00%",    g: 14.1, ltv: 18500000 },
                             { m: 60, c: 32.73, tna: "26,00%",    g: 14.1, ltv: 18500000 },
                         ] 
-                    },  
+                    },
+                    
                     { 
                         nombre: "Autos largo plazo 24 millones", 
                         destacado: false,
                         tna: "varios",  seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "Aplica para Polo Comfortline y Highline, Tera Comfortline, Highline y Outifit, Nivus (Todas las versiones) y Virtus Sense, vigencia: 02/11/2026 - 30/11/2026, disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
+                        descripcion: "vigencia: 02/12/2026 - 31/12/2026, Aplica para Polo Comfortline y Highline, Tera Comfortline, Highline y Outifit, Nivus (Todas las versiones) y Virtus Sense,  disponible para persona fisica, juridica para el canal de venta por concesionario, para venta directa tanto persona fisica como juridica, solo se puede utilizar financiando un minimo de 3 unidades y haciendo uso de la misma camapaña",
                         utilPara: "Polo, Tera, Nivus y Virtus",
                         plazos: [
                             { m: 36, c: 40.06, tna: "21,50%",    g: 14.1, ltv: 24000000 },
@@ -1521,6 +1486,7 @@ const bancos = {
                             { m: 60, c: 34.54, tna: "28,50%",    g: 14.1, ltv: 24000000 },
                         ] 
                     },
+
                     { 
                         nombre: "Leasing", 
                         destacado: false,
@@ -1533,6 +1499,7 @@ const bancos = {
                             { m: 48, c: 39.01, tna: "35,9%", ltv: 95, g: 2 },
                         ] 
                     },
+
                 ]
             },
 
