@@ -1204,7 +1204,7 @@ const bancos = {
                         nombre: "Tasas especiales ByD (Novedad!)", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "TASA FIJA, Fecha de vigencia: 07/11/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
+                        descripcion: "TASA FIJA, Fecha de vigencia: 02/12/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
                         utilPara: "Todos los modelos de ByD",
                         plazos: [
                                 { m: 12, tna: "0,00%", ltv:  20000000, c: 83.33, g: 13}, 
@@ -1217,7 +1217,7 @@ const bancos = {
                         nombre: "Tasa UVA (Novedad!)", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "TASA UVA, Fecha de vigencia: 07/11/2026 aplica para Dolphin mini, Yuan Pro, Song Pro y SEAL 5, la cuota incluye intereses e IVA",
+                        descripcion: "TASA UVA, Fecha de vigencia: 02/12/2026 aplica para Dolphin mini, Yuan Pro, Song Pro y SEAL 5, la cuota incluye intereses e IVA",
                         utilPara: "Dolphin mini, Yuan Pro, Song Pro y SEAL 5",
                         plazos: [
                             { m: 12, tna: "0,0%",  ltv: 20000000, c: 83.33, g: 8}, 
@@ -1229,7 +1229,7 @@ const bancos = {
                         nombre: "Tasa reducidas ByD 0% (Tasa fija)", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, 
-                        descripcion: "TASA FIJA, Fecha de vigencia: 07/11/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
+                        descripcion: "TASA FIJA, Fecha de vigencia: 02/12/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
                         utilPara: "Todos los modelos de ByD",
                         plazos: [
                             { m: 12, tna: "0%", cft: "0%", ltv: 80, c: 83.33, g: 21 },
@@ -1241,7 +1241,7 @@ const bancos = {
                         nombre: "Tasa reducidas 0% ByD", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, ltv: 80,
-                        descripcion: "Fecha de vigencia: 07/11/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
                         utilPara: "Todos los modelos de ByD",
                         plazos: [
                             { m: 12, c: 88.88, tna: "10,00%", cft: "12,79%", g: 17}, 
@@ -1257,7 +1257,7 @@ const bancos = {
                         nombre: "Tasa reducidas 0% ByD", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, ltv: 60,
-                        descripcion: "Fecha de vigencia: 07/11/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
+                        descripcion: "Fecha de vigencia: 02/12/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
                         utilPara: "Todos los modelos de ByD",
                         plazos: [
                             { m: 12, c: 83.33, tna: "0,0%", cft: "0,0%", g: 11 }, 
@@ -1270,7 +1270,7 @@ const bancos = {
                         nombre: "Tasa reducidas 0% ByD (Tasa UVA)", 
                         destacado: true,
                         seguro: "CAUTIVO", baseCalculo: 1000, ltv: 80,
-                        descripcion: "Tasa UVA,Fecha de vigencia: 07/11/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
+                        descripcion: "Tasa UVA,Fecha de vigencia: 02/12/2026 aplica para todos los modelos de ByD, la cuota incluye intereses e IVA",
                         utilPara: "Todos los modelos de ByD",
                         plazos: [
                             { m: 12, c: 88.82, tna: "9,90%", cft: "12,66%", g: 6 }, 
