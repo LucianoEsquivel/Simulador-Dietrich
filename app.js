@@ -1927,28 +1927,57 @@ const bancos = {
                 planes: [
 
                     { 
-                        nombre: "Tasa Tradicional 32,90%, Especial Black Friday", 
+                        nombre: "BYD Convenio 0%", 
                         destacado: true,
-                        tna: "32,90%", gastos: 2, ltv: 100, baseCalculo: 100000, 
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 26/11/2026 - 30/11/2026",
+                        tna: "0%", cft: "0%", gastos: 12, ltv: 20000000, baseCalculo: 100000, 
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
-                            { m: 12, c: 10219.22,}, 
-                            { m: 18, c: 7440.06,}, 
-                            { m: 24, c: 6072.38,}, 
+                            { m: 12, c: 8333.33,}, 
                         ] 
                     },
 
                     { 
-                        nombre: "Tasa 9,90% UVA, Especial Black Friday", 
+                        nombre: "BYD Convenio 0% UVA", 
                         destacado: true,
-                        tna: "UVA + 9,90%", ltv: 100, baseCalculo: 100000,
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 26/11/2026 - 30/11/2026",
+                        tna: "0%", cft: "0%", gastos: 7, ltv: 20000000, baseCalculo: 100000, 
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
-                            { m: 12, c: 8882.20, g: 2}, 
-                            { m: 18, c: 6094.67, g: 2}, 
-                            { m: 24, c: 4702.95, g: 2}, 
+                            { m: 12, c: 8333.33,}, 
+                        ] 
+                    },
+
+                    { 
+                        nombre: "BYD Convenio 9,90%", 
+                        destacado: true,
+                        tna: "9,90%", cft: "12,66%", gastos: 12.5, ltv: 25000000, baseCalculo: 100000, 
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
+                        utilPara: "ByD",
+                        plazos: [
+                            { m: 18, c: 6094.67,}, 
+                        ] 
+                    },
+
+                    { 
+                        nombre: "BYD Convenio 9,90% UVA", 
+                        destacado: true,
+                        tna: "9,90%", cft: "12,66%", gastos: 5, ltv: 25000000, baseCalculo: 100000, 
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
+                        utilPara: "ByD",
+                        plazos: [
+                            { m: 18, c: 6094.67,}, 
+                        ] 
+                    },
+
+                    { 
+                        nombre: "BYD Convenio 19,90%", 
+                        destacado: true,
+                        tna: "19,90%", cft: "26,92%", gastos: 10.5, ltv: 30000000, baseCalculo: 100000, 
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
+                        utilPara: "ByD",
+                        plazos: [
+                            { m: 24, c: 5277.48,}, 
                         ] 
                     },
 
@@ -1956,7 +1985,7 @@ const bancos = {
                         nombre: "BYD Exlusivo Tradicional 32,90%", 
                         destacado: true,
                         tna: "32,90%", cft: "47,94%%", gastos: 2, ltv: 100, baseCalculo: 100000, 
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 22/10/2026",
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 10219.22,}, 
@@ -1972,7 +2001,7 @@ const bancos = {
                         nombre: "BYD Exlusivo UVA 11,90%", 
                         destacado: true,
                         tna: "11,90%", cft: "15,39%%", gastos: 2, ltv: 100, baseCalculo: 100000, 
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 22/10/2026",
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 8995.04,}, 
@@ -1988,7 +2017,7 @@ const bancos = {
                         nombre: "Tasa 0%, TRADICIONAL c/quebranto",
                         destacado: true, 
                         tna: "0%", cft: "0%", ltv: 100, seguro: "Cautivo", baseCalculo: 100000, 
-                        descripcion: "Crédito prendario BBVA cuota fija, vigencia: 21/10/2026",
+                        descripcion: "Crédito prendario BBVA cuota fija, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 8333.33, g: 20 }, 
@@ -2003,7 +2032,7 @@ const bancos = {
                         nombre: "Tasa 0% + UVA c/quebranto", 
                         destacado: true,
                         tna: "UVA + 0%", cft: "0%", ltv: 100, baseCalculo: 100000, 
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 21/10/2026",
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 8333.33, g: 11 }, 
@@ -2018,7 +2047,7 @@ const bancos = {
                         nombre: "Tasa 9,90% TRADICIONALc/quebranto", 
                         destacado: true,
                         tna: "UVA + 9,90%", cft: "12,66%", ltv: 100, valorUVA: 1706.43, baseCalculo: 100000, esUVA: true, 
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 21/10/2026",
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 8882.20, g: 16 }, 
@@ -2033,7 +2062,7 @@ const bancos = {
                         nombre: "Tasa 9,90% + UVA c/quebranto", 
                         destacado: true,
                         tna: "UVA + 9,90%", cft: "12,66%", ltv: 100, baseCalculo: 100000,
-                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 21/10/2026",
+                        descripcion: "Credito prendario de BBVA para ByD, vigencia: 03/12/2026",
                         utilPara: "ByD",
                         plazos: [
                             { m: 12, c: 8882.20, g: 5}, 
